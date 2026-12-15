@@ -1,6 +1,7 @@
 # tododdle-support
 
-SDKs for one-way in-app issue reporting into a ToDoddle Support project.
+SDKs that let people report bugs and send feedback from inside your app or game. Reports arrive in
+ToDoddle as support cases with linked tickets. Receiving reports needs a ToDoddle Pro or Business plan.
 
 - `contract/openapi.yaml`: the v1 HTTP contract every SDK follows. Validate it with
   `npx @redocly/cli lint contract/openapi.yaml`.
@@ -14,10 +15,10 @@ Every platform is released together from one `v<version>` tag:
 |---|---|---|
 | `packages/js` | `@krffl/tododdle-support` (headless core plus a small web dialog) | `npm install @krffl/tododdle-support` |
 | `packages/react-native` | `@krffl/tododdle-support-react-native` | `npm install @krffl/tododdle-support-react-native` |
-| `swift` | `TododdleSupport` | Swift Package Manager: this repository URL, from `1.0.0` |
-| `kotlin` | `com.github.krffl.tododdle-support:support` (+ `support-compose`, `support-offline`) | JitPack: `implementation("com.github.krffl.tododdle-support:support-compose:v1.0.0")` |
-| `flutter` | `tododdle_support` | git dependency with `path: flutter` and `ref: v1.0.0` |
-| `godot` | `addons/tododdle_support` (Godot 4 addon: client plus a report dialog) | copy `godot/addons/tododdle_support` from the `v1.0.0` tag into your game's `addons/` |
+| `swift` | `TododdleSupport` | Swift Package Manager: this repository URL, from `1.0.3` |
+| `kotlin` | `com.github.krffl.tododdle-support:support` (+ `support-compose`, `support-offline`) | JitPack: `implementation("com.github.krffl.tododdle-support:support-compose:v1.0.3")` |
+| `flutter` | `tododdle_support` | git dependency with `path: flutter` and `ref: v1.0.3` |
+| `godot` | `addons/tododdle_support` (Godot 4 addon: client plus a report dialog) | copy `godot/addons/tododdle_support` from the `v1.0.3` tag into your game's `addons/` |
 
 Each folder's README has the full setup and an example app.
 

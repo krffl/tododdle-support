@@ -25,7 +25,7 @@ dependencyResolutionManagement {
 }
 ```
 
-Then add the modules you need. `<tag>` is a Git tag of `krffl/tododdle-support`, for example `v1.0.0`.
+Then add the modules you need. `<tag>` is a Git tag of `krffl/tododdle-support`, for example `v1.0.3`.
 
 ```kotlin
 dependencies {

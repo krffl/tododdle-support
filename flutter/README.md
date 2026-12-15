@@ -20,7 +20,7 @@ dependencies:
     git:
       url: https://github.com/krffl/tododdle-support
       path: flutter
-      ref: v1.0.0
+      ref: v1.0.3
 ```
 
 Requires Flutter 3.35 or later (Dart 3.9).

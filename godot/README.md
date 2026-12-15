@@ -19,7 +19,7 @@ Copy `godot/addons/tododdle_support` from this repository into your game as
 To take the files straight from a release tag:
 
 ```sh
-git clone --depth 1 --branch v1.0.0 --filter=blob:none --sparse \
+git clone --depth 1 --branch v1.0.3 --filter=blob:none --sparse \
   https://github.com/krffl/tododdle-support.git tododdle-support
 git -C tododdle-support sparse-checkout set godot/addons/tododdle_support
 cp -R tododdle-support/godot/addons/tododdle_support <your-game>/addons/

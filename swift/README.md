@@ -12,14 +12,14 @@ each one becomes a Support ticket, and the reporter gets no email or replies.
 ## Install
 
 Add the package with Swift Package Manager from `https://github.com/krffl/tododdle-support`, using
-a version tag (for example "Up to Next Major Version" from `1.0.0`).
+a version tag (for example "Up to Next Major Version" from `1.0.3`).
 
 In Xcode: File > Add Package Dependencies, paste the URL, and add the `TododdleSupport` library.
 
 In `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/krffl/tododdle-support", from: "1.0.0"),
+.package(url: "https://github.com/krffl/tododdle-support", from: "1.0.3"),
 // …
 .target(name: "MyApp", dependencies: [
     .product(name: "TododdleSupport", package: "tododdle-support"),
